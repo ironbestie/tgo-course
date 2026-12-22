@@ -12,5 +12,12 @@
     "nats_total": 15824.455078125,
     "nats_per_word": 7.9122275390625,
     "ppl_per_word": 2730.465916665355
+  },
+  "qwen": {
+    "model": "Qwen/Qwen3-0.6B-Base",
+    "tokens": 3870,
+    "nats_total": 12413.21263885498,
+    "nats_per_word": 6.2066063194274905,
+    "ppl_per_word": 496.01507500955523
   }
 }
